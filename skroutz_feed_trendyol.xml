@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-11-10 15:13:12</created_at>
+  <created_at>2026-12-02 14:33:58</created_at>
   <products>
     <product>
       <id>8434685528870</id>
@@ -1991,8 +1991,8 @@
       <availability>In Stock</availability>
       <manufacturer><![CDATA[Heavy Tools]]></manufacturer>
       <mpn>B05-016S26</mpn>
-      <instock>Y</instock>
-      <quantity>1</quantity>
+      <instock>N</instock>
+      <quantity>0</quantity>
       <size><![CDATA[Standard]]></size>
       <color><![CDATA[Kaki]]></color>
       <description><![CDATA[Brand Heavy Tools. Rucsacuri, culoare kaki, marime Standard.]]></description>
@@ -4327,8 +4327,8 @@
       <manufacturer><![CDATA[Heavy Tools]]></manufacturer>
       <mpn>T12-016W25</mpn>
       <ean>5996610558787</ean>
-      <instock>Y</instock>
-      <quantity>1</quantity>
+      <instock>N</instock>
+      <quantity>0</quantity>
       <size><![CDATA[M]]></size>
       <color><![CDATA[Albastru inchis]]></color>
       <description><![CDATA[Brand Heavy Tools. Rochii, culoare albastru inchis, marime M.]]></description>
@@ -4396,8 +4396,8 @@
       <manufacturer><![CDATA[Heavy Tools]]></manufacturer>
       <mpn>T05-029W25</mpn>
       <ean>5996610561398</ean>
-      <instock>Y</instock>
-      <quantity>1</quantity>
+      <instock>N</instock>
+      <quantity>0</quantity>
       <size><![CDATA[M]]></size>
       <color><![CDATA[Cremă]]></color>
       <description><![CDATA[Brand Heavy Tools. Hanorace, culoare cremă, marime M.]]></description>
@@ -4481,8 +4481,8 @@
       <availability>In Stock</availability>
       <manufacturer><![CDATA[Heavy Tools]]></manufacturer>
       <mpn>T15-020S25</mpn>
-      <instock>Y</instock>
-      <quantity>1</quantity>
+      <instock>N</instock>
+      <quantity>0</quantity>
       <size><![CDATA[M]]></size>
       <color><![CDATA[Albastru închis]]></color>
       <description><![CDATA[Tricou pentru femei cu maneci lungi, croiala dreapta si decolteu barcuta. Dungile in stil nautic adauga un aspect elegant. Fabricat dintr-un material placut din bumbac amestecat cu elastan pentru un confort sporit. Logo al brandului pe lateral, buzunar frontal cu logo. Material: 95% bumbac, 5% elastan, single jersey. Modelul are 175 cm inaltime si poarta marimea S.]]></description>
@@ -6620,8 +6620,8 @@
       <manufacturer><![CDATA[Heavy Tools]]></manufacturer>
       <mpn>T02028S2601.M</mpn>
       <ean>5996610648877</ean>
-      <instock>Y</instock>
-      <quantity>1</quantity>
+      <instock>N</instock>
+      <quantity>0</quantity>
       <size><![CDATA[M]]></size>
       <color><![CDATA[Alb]]></color>
       <description><![CDATA[Bluza de damă cu guler rotund, croială slim fit, cu manșete și tiv cu nervuri, logo-ul brandului brodat pe față. Material: 58% bumbac, 38% poliester, 4% elastan, French terry. Asorteaz-o cu pantalonii noștri ZARIVAS26 sau ZOBERTA. Modelul are 175 cm înălțime și poartă mărimea S.]]></description>
